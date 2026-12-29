@@ -3,18 +3,18 @@
 This project presents an interactive **Power BI dashboard** built on the *Global Superstore* dataset.
 The goal is to analyze sales performance, profitability, and category/regional trends to identify business opportunities and areas for optimization.
 
-Dataset used: **Global Superstore 2012–2015**
+Dataset used: **Global Superstore 2012–2015**, a sample of 1,000 order lines
 
 ---
 
 ## 🧠 **Key Insights**
 
-* **Technology** — leader in both profit (**145K**) and sales (**0.76M**).
-* **Furniture** — stable medium profit (**82K**).
-* **Office Supplies** — lowest profit (**62K**), requires discount & pricing analysis.
+* **Technology** — leader in profit (**145K**), sales (**0.76M**), and margin (**19%**).
+* **Furniture** — profit of **82K**, but the lowest margin (**14%**), so its discounts and pricing are worth checking first.
+* **Office Supplies** — lowest profit (**62K**) because sales are smaller; margin is **17%**.
 * **Best quarter:** Q4 — peak values for both sales and profit.
 * **Best year:** 2015 — highest totals (**Sales: 0.61M, Profit: 104K**).
-* **Average profit margin:** **19%**, indicating strong business efficiency.
+* **Overall profit margin:** **17%** (289K profit on 1.71M sales).
 
 ---
 
@@ -71,8 +71,8 @@ Conditional formatting thresholds:
 
 ### **1. KPI Cards**
 
-* Total Profit by Category
-* Profit Margin by Category
+* Total Profit
+* Profit Margin
   Highlighted with conditional formatting rules.
 
 ### **2. Category Performance**
@@ -90,7 +90,7 @@ Conditional formatting thresholds:
 * *Total Sales & Profit by Quarter*
 * *Total Sales & Profit by Year*
 
-These charts show consistent growth with clear seasonal patterns.
+Sales grew every year and peaked in Q4. Profit dipped in 2013 (46K, down from 54K in 2012) and then recovered.
 
 ---
 

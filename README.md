@@ -1,14 +1,14 @@
 # 🧠 Portfolio
 
 Welcome!  
-This repository presents examples of my work as a **Operations & Data Analyst**, demonstrating my ability to collect, clean, analyze, and visualize data to generate actionable business insights.
+This repository presents examples of my work in **data analysis and business intelligence**, demonstrating my ability to collect, clean, analyze, and visualize data to generate actionable business insights.
 
 ---
 
 ## 👨‍💻 About Me
-I’m **Aleksandr Svirskii**, a Bachelor’s student in **Information Science And Applied AI** at *Bar-Ilan University*.  
-Throughout my studies, I’ve developed strong analytical thinking and a particular passion for **database analysis and visualization**.  
-I’m currently seeking an Operations/Data Analyst position to apply my skills and continue learning through real-world projects.
+I’m **Aleksandr Svirskii**, a graduate in **Information Science and Applied AI** (B.A., magna cum laude) from *Bar-Ilan University*.  
+I work as an AI Automation Developer at an AI startup and have a particular interest in **data analysis and visualization**.  
+I’m looking for a full-time role in data analysis, BI, or AI automation.
 
 ---
 
@@ -18,10 +18,10 @@ I’m currently seeking an Operations/Data Analyst position to apply my skills a
 Python · SQL · C# · JavaScript · HTML · CSS · Kotlin  
 
 **Databases:**  
-MySQL · MongoDB  
+MySQL · MongoDB · BigQuery  
 
 **Data Tools:**  
-Excel · Power BI · SQL · Python (pandas, matplotlib, seaborn)  
+Excel · Power BI · Tableau · SQL · Python (pandas, matplotlib, seaborn)  
 
 **Other Tools & Platforms:**  
 ASP.NET · WordPress (basic site creation, theme customization, content management)    
@@ -32,16 +32,18 @@ ASP.NET · WordPress (basic site creation, theme customization, content manageme
 
 | Project | Description | Tools |
 |----------|--------------|--------|
-| [Sales Performance Dashboard](./project_1_sales_dashboard) | An interactive Power BI dashboard analyzing profitability and sales trends by category and region. | Power BI / Excel |
-| [Customer Segmentation Analysis](./project_2_customer_segmentation) | Customer segmentation and retention study using Python and RFM analysis. | Python / pandas / seaborn |
-| [SQL Business Insights](./project_3_sql_insights) | Collection of SQL queries delivering business insights from a sales dataset. | MySQL / PostgreSQL |
+| [Cyclistic Bike-Share Case Study](./cyclistic-case-study) | Analysis of 5.5M ride records: how casual riders differ from annual members, with recommendations. | SQL (BigQuery) / Tableau |
+| [Sales Performance Dashboard](./project_1_sales_dashboard) | Interactive dashboard of profit, margin, and sales by category, region, quarter, and year. | Power BI / DAX |
+| [Sales Overview Dashboard](./project_2_sales_overview) | Overview of 51,290 order lines (2011–2014), including how I found and fixed a data-import error. | Power BI / DAX / Excel |
+| [Pivot Table Analysis](./project_4_pivot_table) | Sales analysis by product, store, agent, and month. | Excel |
+| [Infographic: Password Study](./project_3_infographic_password_study) | One-page visual summary of an academic study on how people choose passwords. | Napkin AI |
 
 *(More projects will be added as my portfolio evolves.)*
 
 ---
 
 ## 🎓 Education
-**Bar-Ilan University** — Bachelor’s Degree in Information Science  
+**Bar-Ilan University** — B.A. in Information Science and Applied AI, magna cum laude  
 *October 2022 – October 2025*  
 
 **Bar-Ilan University Python BISchool Certification**  

@@ -5,18 +5,28 @@
 This project presents an interactive **Sales Overview Dashboard** built for the *Global Superstore* dataset covering years **2011–2014**.
 The dashboard focuses on high-level business performance, including sales trends, profitability, product categories, customer segments, and regional distribution.
 
-Dataset shown in the original assignment: **Global Superstore 2011–2014**.
+Dataset: **Global Superstore 2011–2014**, 51,290 order lines.
 
 ---
 
 # ⭐ **Key Insights**
 
-* **Total Profit** across regions reached **$3.81B**, with **West, East, Central and South** regions leading in performance.
-* **Total Sales** amounted to **$299.75M**, showing strong revenue across all markets.
-* **Technology** and **Furniture** show strong category-level activity with **8.4K–8.2K orders**, while **Office Supplies** leads in volume (**19K orders**).
-* **Sales Trends Over Time** show a significant increase between **2011 and 2014**, growing from **$62M to $96M**.
-* **Consumer Segment** dominates all orders (**51.46%**), followed by Corporate (**30.13%**) and Home Office (**18.41%**).
-* Regional profit varies significantly, with the **West ($1.05B)**, **East ($0.92B)**, and **Central ($0.71B)** being the most profitable regions.
+* **Total Sales** amounted to **$12.64M** and **Total Profit** to **$1.47M**, an overall margin of **11.6%**.
+* **Sales grew every year**, from **$2.26M** in 2011 to **$4.30M** in 2014 (+90%).
+* **Office Supplies** leads in volume (**19.0K orders**), followed by Technology (**8.4K**) and Furniture (**8.2K**).
+* **Consumer** is the largest segment (**51.46%** of orders), followed by Corporate (**30.13%**) and Home Office (**18.41%**).
+* The most profitable regions are **Central ($311K)**, **North ($195K)**, and **North Asia ($166K)**.
+* **Southeast Asia** earned only **$18K** on **$0.88M** of sales, a margin of about 2%.
+
+---
+
+# 🧹 **Data Quality Note**
+
+The first version of this dashboard showed total profit higher than total sales, which is impossible.
+The cause was regional settings in Excel: values such as `17.10` were read as dates and stored as date serial numbers (`45674`).
+This affected 6,634 Sales values and 13,427 Profit values out of 51,290 rows.
+
+I went back to the original CSV, restored the numbers, and compared the dashboard totals with the source file.
 
 ---
 
@@ -45,7 +55,7 @@ Line chart showing year-over-year growth (2011–2014).
 
 ### **3. Orders by Product Category**
 
-Bar chart representing count of orders in:
+Bar chart with the number of unique orders in:
 
 * Office Supplies
 * Technology
@@ -72,8 +82,8 @@ Column chart showing regional profitability.
 # 🧮 **DAX Measures Used**
 
 ```DAX
-Total Sales = SUM('Global_Superstore'[Sales])
-Total Profit = SUM('Global_Superstore'[Profit])
+Total Sales = SUM('Global-Superstore'[Sales])
+Total Profit = SUM('Global-Superstore'[Profit])
 ```
 
 ---
